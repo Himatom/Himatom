@@ -24,7 +24,7 @@
   <tr>
     <td width="60%">
       <h2>👨‍💻 About Me</h2>
-      <p>I am a 4th-semester B.Tech Data Science student with a deep focus on artificial intelligence, data analytics, and building intelligent systems. I believe in the principle of <b>Kaizen</b>—continuous, incremental daily improvement—both in my code and in my life.</p>
+      <p>I am a 5th-semester B.Tech Data Science student with a deep focus on artificial intelligence, data analytics, and building intelligent systems. I believe in the principle of <b>Kaizen</b>—continuous, incremental daily improvement—both in my code and in my life.</p>
       <ul>
         <li>🚀 <b>Currently Building:</b> An <b>AI Financial Advisor</b> leveraging data-driven insights.</li>
         <li>🎯 <b>Current Goal:</b> Rigorously preparing for <b>GATE 2027</b> in Data Science and Artificial Intelligence.</li>
